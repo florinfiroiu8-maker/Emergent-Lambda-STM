@@ -12,7 +12,25 @@ Preprint, v1, 13 November 2026 · **DOI: [10.5281/zenodo.24184560](https://doi.o
 
 ---
 
-## Abstract
+## Abstract The Phase Exclusion Principle (PhEP) — the postulate that no two neighbouring elements of a pregeometric SU(2) substrate may be fully synchronised, imposed as a restriction of configuration space rather than as an interaction — is  the single additional postulate introduced in the framework documented here. Emergent ΛSTM places SU(2) variables on the sites and links of a periodic hypercubic lattice, takes the standard. 
+
+Hamiltonian of an adjoint lattice gauge–Higgs system, and restricts it to the domain C_PhEP in which the gauge-covariant overlap S of every link obeys S ≤ cos(2πε). We report what can be derived or computed from this starting point, and nothing more.
+
+(i) The potential is bounded below by a floor, J(1 − cos 2πε) per link, attained by aone-parameter family of flat, fully saturated vacua.
+
+(ii) In a suitable frame these vacua are spirals of the site field along a lattice diagonal. Around them the unconstrained fluctuation operator is exactly the plaquette Hessian, and its spectrum is obtained in closed form: D−1 massless branches of speed c = √(Kp/M), identical on every vacuum (a lattice Maxwell field), and 2(D−1) charged branches with the same dispersion displaced in momentum by the pitch of the spiral.
+
+(iii) The spectrum tangent to the saturated constraints carries one soft branch, whichis uniaxial, blind along the spiral direction, and vacuum dependent; a closed form for it is found and verified numerically in D = 2, 3, 4.
+
+(iv) The fluctuation space contains no elementary helicity ±2, so any emergent metric must be at least bilinear in the substrate fields.
+
+(v) A gauge-covariant frame built from the link overlap turns PhEP into a minimum-length statement, but the resulting candidate metric has rank one on the vacuum, and a non-degenerate saturated frame costs energy.
+
+A non-degenerate emergent metric, the emergence operator, and the closure of the dynamics on C_PhEP are open. The article also records a dimensional two-wall bracket, a coincidence of acceleration scales, one mechanism falsified by its own arithmetic, and one conjecture on topological cores.
+
+STATUS. ΛSTM is an evolving theoretical research framework. This article documents its current conceptual and mathematical structure, together with the results that can be explicitly identified and assessed at the time of writing. The derivation of emergent geometry, the establishment of a fully consistent dynamical formalism, and the recovery of known physical theories or of quantitative observational predictions remain ongoing research objectives; none of them has been achieved. This work has not been peer reviewed. The author is an independent researcher; there is no institutional affiliation and no funding to declare.
+
+CONTENTS OF THIS DEPOSIT. The article (PDF); a supplementary archive containing the Python scripts and raw output logs behind every computed number and every figure; and the LaTeX source with bibliography. Every computed number in the article is traceable to a script in the archive.
 
 <!-- PASTE THE ABSTRACT FROM THE PAPER HERE, unchanged. -->
 
