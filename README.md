@@ -70,9 +70,33 @@ The same files are archived under the DOI above, which is the citable version
 of record.
 
 ## Originality note
+ΛSTM is built from a native core and from standard machinery, and this section
+states which is which. The full audit is §12.2 of the preprint.
 
-<!-- What is native to ΛSTM and what is imported, in a few lines. Standard
-     lattice gauge machinery (Kogut-Susskind) is imported; name what is yours. -->
+Native. The Phase Exclusion Principle itself, in its invariant group-distance
+form $\tfrac{1}{2}\,\mathrm{Re}\,\mathrm{Tr}(U_i^{\dagger}U_j)\le\cos 2\pi\varepsilon$
+on every link — and the strictly positive energy floor, which follows from it as a
+theorem rather than being assumed. The granule as an $SU(2)$ rotor on
+$L^{2}(SU(2))$ rather than a qubit, forced by the spinorial period. The invariant
+edge density $1-S_\ell$ and the chord identity. The covariant frame $V_\mu(i)$
+built from four factors, together with the discrimination of that convention
+against its three-factor and adjoint rivals. The candidate metric
+$g^{\mathrm{cand}}_{\mu\nu}$ obtained from it.
+
+Imported. The lattice gauge apparatus: the Kogut–Susskind Hamiltonian, $SU(2)$
+link variables, plaquette holonomy. Postulate 1 — the periodic hypercubic lattice —
+is a computational specialisation, tagged [P] and imported; the underlying ontology
+is relational and topological, and the lattice is scaffolding, not substrate. The
+frame–metric relation $g_{\mu\nu}=\delta_{ab}\,\theta^{a}{}_{\mu}\theta^{b}{}_{\nu}$
+is standard first-order (Cartan) formalism. The induced-gravity (Sakharov) route.
+The Finkelstein–Rubinstein theorem. Berg–Lüscher normalisation.
+
+Convergent — reached independently here, but with existing prior art, and
+therefore counted as non-native: Chrono-Grid Dynamics (Eur. Phys. J. C, 2026)
+arrives at the same class of architecture — discrete 3D network, spin-1/2 on sites,
+dynamical $SU(2)$ edges, plaquette, Gauss law, a bilinear metric in a frame
+extracted by SVD of spin correlations. Cited here as related work developed
+independently, not as a source.
 
 ## Keywords
 
